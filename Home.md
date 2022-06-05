@@ -67,22 +67,28 @@ Video source: https://www.pexels.com/ko-kr/video/7709470/
 In this sample video there are no metadata, audio data, we can analyze only the images in the video. We don't have to determine the voice insertion section
 
  Step 1. capture images at regular time intervals.
+ 
  Using python image capture
 
  Step 2. Analysis of in information in the created image.
 
 <img width="544" alt="step2" src="https://user-images.githubusercontent.com/97940568/172041252-65f2090a-b076-4f5b-82b8-8dbec70dd495.png">
- Using Image analysis API(kakao) and  Priority algorithm
+ 
+Using Image analysis API(kakao) and  Priority algorithm
 
 Analyzed information: people, books, flowerpots, accessories
+
 ->A person is looking at a book. There are flower-pots and accessories.
 
  Step 3. Decide which voice guidance will be inserted.
+
  Step 4. Check where voice can be inserted.
+
 (For this video, there is no audio data, so audio is inserted at the location where the video was analyzed)
 
  Step 5. Play audio during video playback
  ex>
+
 <img width="577" alt="step5" src="https://user-images.githubusercontent.com/97940568/172041749-325fb8cd-3f6f-4d96-b3ad-821ce8fc25b6.png">
 
 Sample video (2)
@@ -92,22 +98,29 @@ video source : https://www.pexels.com/ko-kr/video/7709470/
 Also in this sample video there are no audio data, we can analyze only the images in the video and meta data. We don't have to determine the voice insertion section
 
  Step 1. capture images at regular time intervals.
+
  Using python image capture
 
  Step 2. Analysis of in information in the created image.
 
  Using Image analysis API(kakao) and  Priority algorithm
+
  ->This case, use Samsung Bixby AI image analysis
 
 <img width="577" alt="step2_2" src="https://user-images.githubusercontent.com/97940568/172041961-93e73b42-4795-46c0-80e4-880407722234.png">
 
  Step 3. Decide which voice guidance will be inserted.
+
  If the same scene lasts for several screenshots, skip until the scene changes. ex> 한 무리의 사람들이 테이블에 앉아있다.
+
  Step 4. Check where voice can be inserted.
+
  Step 5. Play audio during video playback
+
 <img width="595" alt="step5_2" src="https://user-images.githubusercontent.com/97940568/172042171-3f93256d-e6f5-4e1a-9ee8-ed7634cea00f.png">
 
 ## 4. Role & Schedule
+
 <img width="1432" alt="role" src="https://user-images.githubusercontent.com/97940568/172042266-8e687efc-0ed7-4429-b762-b243cd064da1.png">
 
 
