@@ -40,5 +40,11 @@ After figuring out where the information to be delivered will be delivered by vo
   
   ![image](https://user-images.githubusercontent.com/103511161/172039063-0d227788-d045-43c8-a749-f8550653351f.png)
 
-## 3. Development Process
+## 3. Detailed Development Process
+y
+In data analysis course, we need to analyze sub-title data and voice data. Find the empty space in the video and insert audio used in priority algorithm. Analyze the subtitles, and compare with audio data, it is used to understand the contents of the video.
+
+<img width="592" alt="스크린샷 2022-06-05 오후 4 37 48" src="https://user-images.githubusercontent.com/97940568/172040556-04360de7-fffb-4fae-b411-8898bf3fd53d.png">
+
+
 ## 4. Role & Schedule
