@@ -62,15 +62,8 @@ Find the empty space in the video and insert audio used in priority algorithm. A
 An algorithm for identifying important content by comparing and analyzing image and voice information on a screen.
 The more you repeat, the higher the weight, the more important it is to overlap the voice data.
 
-
-
-
-
-
-
-
-
-
+ **띄어쓰기**
+ **띄어쓰기**
 * Example Implementation
 
 
