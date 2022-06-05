@@ -41,7 +41,7 @@ After figuring out where the information to be delivered will be delivered by vo
   ![image](https://user-images.githubusercontent.com/103511161/172039063-0d227788-d045-43c8-a749-f8550653351f.png)
 
 ## 3. Detailed Development Process
-y
+
 In data analysis course, we need to analyze subtitle data, voice data, image data and meta data. 
 
 1) voice data and subtitle data
@@ -58,8 +58,51 @@ Priority Algorithm: determine which information to guide
 An algorithm for identifying important content by comparing and analyzing image and voice information on a screen.
 The more you repeat, the higher the weight, the more important it is to overlap the voice data.
 
+Example Implementation
 
+Sample video (1)
+Video source: https://www.pexels.com/ko-kr/video/7709470/
 
-<img width="294" alt="image" src="https://user-images.githubusercontent.com/97940568/172040992-f95aa53d-df20-4ae8-857a-d11c0545252f.png">
+In this sample video there are no metadata, audio data, we can analyze only the images in the video. We don't have to determine the voice insertion section
+
+ Step 1. capture images at regular time intervals.
+ Using python image capture
+ Step 2. Analysis of in information in the created image.
+<img width="544" alt="step2" src="https://user-images.githubusercontent.com/97940568/172041252-65f2090a-b076-4f5b-82b8-8dbec70dd495.png">
+ Using Image analysis API(kakao) and  Priority algorithm
+Analyzed information: people, books, flowerpots, accessories
+->A person is looking at a book. There are flower-pots and accessories.
+
+ Step 3. Decide which voice guidance will be inserted.
+ Step 4. Check where voice can be inserted.
+(For this video, there is no audio data, so audio is inserted at the location where the video was analyzed)
+
+ Step 5. Play audio during video playback
+ ex>
+<img width="577" alt="step5" src="https://user-images.githubusercontent.com/97940568/172041749-325fb8cd-3f6f-4d96-b3ad-821ce8fc25b6.png">
+
+Sample video (2)
+video source : https://www.pexels.com/ko-kr/video/7709470/
+
+Also in this sample video there are no audio data, we can analyze only the images in the video and meta data. We don't have to determine the voice insertion section
+
+ Step 1. capture images at regular time intervals.
+ Using python image capture
+ Step 2. Analysis of in information in the created image.
+ Using Image analysis API(kakao) and  Priority algorithm
+ ->This case, use Samsung Bixby AI image analysis
+<img width="577" alt="step2_2" src="https://user-images.githubusercontent.com/97940568/172041961-93e73b42-4795-46c0-80e4-880407722234.png">
+
+ Step 3. Decide which voice guidance will be inserted.
+ If the same scene lasts for several screenshots, skip until the scene changes. ex> 한 무리의 사람들이 테이블에 앉아있다.
+ Step 4. Check where voice can be inserted.
+ Step 5. Play audio during video playback
+<img width="595" alt="step5_2" src="https://user-images.githubusercontent.com/97940568/172042171-3f93256d-e6f5-4e1a-9ee8-ed7634cea00f.png">
 
 ## 4. Role & Schedule
+<img width="1432" alt="role" src="https://user-images.githubusercontent.com/97940568/172042266-8e687efc-0ed7-4429-b762-b243cd064da1.png">
+
+
+<img width="1394" alt="schedule" src="https://user-images.githubusercontent.com/97940568/172042293-838a3616-1411-4c4c-80cc-5cb07d56a9ed.png">
+
+
