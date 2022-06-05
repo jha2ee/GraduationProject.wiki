@@ -42,7 +42,7 @@ After figuring out where the information to be delivered will be delivered by vo
 
 ## 3. Detailed Development Process
 
-In data analysis course, we need to analyze subtitle data, voice data, image data and meta data. 
+*In data analysis course, we need to analyze subtitle data, voice data, image data and meta data. 
 
 1) voice data and subtitle data
 Find the empty space in the video and insert audio used in priority algorithm. Analyze the subtitles, and compare with audio data, it is used to understand the contents of the video.
@@ -53,12 +53,12 @@ Find the empty space in the video and insert audio used in priority algorithm. A
  Image data is used in utilized for priority algorithm through screen analysis process. Meta data is video title, hashtag, post content, etc.(identify the context of the video and use it for the priority algorithm)
 
 
-Priority Algorithm: determine which information to guide
+*Priority Algorithm: determine which information to guide
 
 An algorithm for identifying important content by comparing and analyzing image and voice information on a screen.
 The more you repeat, the higher the weight, the more important it is to overlap the voice data.
 
-Example Implementation
+*Example Implementation
 
 Sample video (1)
 
