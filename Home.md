@@ -10,7 +10,7 @@ If you can provide a screen commentary service through the program, you can grea
      ![image](https://user-images.githubusercontent.com/103511161/172038176-aa334a27-8821-4ff5-8b5d-75f2ea21de75.png)
 
 ## 2. Program Description
-* Example implementation
+* **Example implementation**
 
   The format of the program we considered is a computer program, and if it is improved to a web version later, more users will be able to use it.
 For the direction of the screen commentary service, we referred to the Screen Commentary 365 rule, focusing on selecting what content is needed for the visually impaired.
@@ -24,11 +24,11 @@ For the direction of the screen commentary service, we referred to the Screen Co
 
   Input type : Enter the video address in the program -> Povide screen commentary after anlaysis
 
-* Program direction
+* **Program direction**
 
   ![image](https://user-images.githubusercontent.com/103511161/172038369-142fc2f3-a2f5-48ef-8060-69614e6a395a.png)
 
-* Expected development process
+* **Expected development process**
 
   ![image](https://user-images.githubusercontent.com/103511161/172039034-c3b6239f-aaa7-4589-ba3a-55efd75a0326.png)
 
@@ -42,7 +42,7 @@ After figuring out where the information to be delivered will be delivered by vo
 
 ## 3. Detailed Development Process
 
-* In data analysis course, we need to analyze subtitle data, voice data, image data and meta data. 
+* **In data analysis course, we need to analyze subtitle data, voice data, image data and meta data.**
 
 1) voice data and subtitle data
 
@@ -57,14 +57,13 @@ Find the empty space in the video and insert audio used in priority algorithm. A
 
 
 
-* Priority Algorithm: determine which information to guide
+* **Priority Algorithm: determine which information to guide**
 
 An algorithm for identifying important content by comparing and analyzing image and voice information on a screen.
 The more you repeat, the higher the weight, the more important it is to overlap the voice data.
 
- **띄어쓰기**
- **띄어쓰기**
-* Example Implementation
+
+* **Example Implementation**
 
 
 > Sample video (1)
@@ -130,7 +129,7 @@ Also in this sample video there are no audio data, we can analyze only the image
 
 ## 4. Role & Schedule
 
-* Role
+* **Role**
 <img width="1432" alt="role" src="https://user-images.githubusercontent.com/97940568/172042266-8e687efc-0ed7-4429-b762-b243cd064da1.png">
 
 
