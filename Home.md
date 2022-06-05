@@ -18,7 +18,7 @@ For the direction of the screen commentary service, we referred to the Screen Co
   ![image](https://user-images.githubusercontent.com/103511161/172038430-82357c66-25fc-4064-a6f4-2a9e865be963.png)
 
 
-* Program outline
+* **Program outline**
 
   Execution : Computer program or Web page -> Extends to mobile version later
 
@@ -66,17 +66,17 @@ The more you repeat, the higher the weight, the more important it is to overlap 
 * **Example Implementation**
 
 
-> Sample video (1)
+> **Sample video (1)**
 
 Video source: https://www.pexels.com/ko-kr/video/7709470/
 
 In this sample video there are no metadata, audio data, we can analyze only the images in the video. We don't have to determine the voice insertion section
 
- Step 1. capture images at regular time intervals.
+ **Step 1**. capture images at regular time intervals.
  
  Using python image capture
 
- Step 2. Analysis of in information in the created image.
+ **Step 2**. Analysis of in information in the created image.
 
 <img width="544" alt="step2" src="https://user-images.githubusercontent.com/97940568/172041252-65f2090a-b076-4f5b-82b8-8dbec70dd495.png">
  
@@ -86,30 +86,30 @@ Analyzed information: people, books, flowerpots, accessories
 
 ->A person is looking at a book. There are flower-pots and accessories.
 
- Step 3. Decide which voice guidance will be inserted.
+ **Step 3**. Decide which voice guidance will be inserted.
 
- Step 4. Check where voice can be inserted.
+ **Step 4**. Check where voice can be inserted.
 
 (For this video, there is no audio data, so audio is inserted at the location where the video was analyzed)
 
- Step 5. Play audio during video playback
+ **Step 5**. Play audio during video playback
  ex>
 
 <img width="577" alt="step5" src="https://user-images.githubusercontent.com/97940568/172041749-325fb8cd-3f6f-4d96-b3ad-821ce8fc25b6.png">
 
 
 
-> Sample video (2)
+> **Sample video (2)**
 
 video source : https://www.pexels.com/ko-kr/video/7709470/
 
 Also in this sample video there are no audio data, we can analyze only the images in the video and meta data. We don't have to determine the voice insertion section
 
- Step 1. capture images at regular time intervals.
+ **Step 1**. capture images at regular time intervals.
 
  Using python image capture
 
- Step 2. Analysis of in information in the created image.
+ **Step 2**. Analysis of in information in the created image.
 
  Using Image analysis API(kakao) and  Priority algorithm
 
@@ -117,13 +117,13 @@ Also in this sample video there are no audio data, we can analyze only the image
 
 <img width="577" alt="step2_2" src="https://user-images.githubusercontent.com/97940568/172041961-93e73b42-4795-46c0-80e4-880407722234.png">
 
- Step 3. Decide which voice guidance will be inserted.
+ **Step 3**. Decide which voice guidance will be inserted.
 
  If the same scene lasts for several screenshots, skip until the scene changes. ex> 한 무리의 사람들이 테이블에 앉아있다.
 
- Step 4. Check where voice can be inserted.
+ **Step 4**. Check where voice can be inserted.
 
- Step 5. Play audio during video playback
+ **Step 5**. Play audio during video playback
 
 <img width="595" alt="step5_2" src="https://user-images.githubusercontent.com/97940568/172042171-3f93256d-e6f5-4e1a-9ee8-ed7634cea00f.png">
 
