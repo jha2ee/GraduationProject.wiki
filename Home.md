@@ -61,15 +61,19 @@ The more you repeat, the higher the weight, the more important it is to overlap 
 Example Implementation
 
 Sample video (1)
+
 Video source: https://www.pexels.com/ko-kr/video/7709470/
 
 In this sample video there are no metadata, audio data, we can analyze only the images in the video. We don't have to determine the voice insertion section
 
  Step 1. capture images at regular time intervals.
  Using python image capture
+
  Step 2. Analysis of in information in the created image.
+
 <img width="544" alt="step2" src="https://user-images.githubusercontent.com/97940568/172041252-65f2090a-b076-4f5b-82b8-8dbec70dd495.png">
  Using Image analysis API(kakao) and  Priority algorithm
+
 Analyzed information: people, books, flowerpots, accessories
 ->A person is looking at a book. There are flower-pots and accessories.
 
@@ -82,15 +86,19 @@ Analyzed information: people, books, flowerpots, accessories
 <img width="577" alt="step5" src="https://user-images.githubusercontent.com/97940568/172041749-325fb8cd-3f6f-4d96-b3ad-821ce8fc25b6.png">
 
 Sample video (2)
+
 video source : https://www.pexels.com/ko-kr/video/7709470/
 
 Also in this sample video there are no audio data, we can analyze only the images in the video and meta data. We don't have to determine the voice insertion section
 
  Step 1. capture images at regular time intervals.
  Using python image capture
+
  Step 2. Analysis of in information in the created image.
+
  Using Image analysis API(kakao) and  Priority algorithm
  ->This case, use Samsung Bixby AI image analysis
+
 <img width="577" alt="step2_2" src="https://user-images.githubusercontent.com/97940568/172041961-93e73b42-4795-46c0-80e4-880407722234.png">
 
  Step 3. Decide which voice guidance will be inserted.
