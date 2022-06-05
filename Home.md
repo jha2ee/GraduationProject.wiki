@@ -53,6 +53,8 @@ Find the empty space in the video and insert audio used in priority algorithm. A
  Image data is used in utilized for priority algorithm through screen analysis process. Meta data is video title, hashtag, post content, etc.(identify the context of the video and use it for the priority algorithm)
 
 
+
+
 * Priority Algorithm: determine which information to guide
 
 An algorithm for identifying important content by comparing and analyzing image and voice information on a screen.
@@ -60,7 +62,7 @@ The more you repeat, the higher the weight, the more important it is to overlap 
 
 * Example Implementation
 
-Sample video (1)
+> Sample video (1)
 
 Video source: https://www.pexels.com/ko-kr/video/7709470/
 
@@ -91,7 +93,9 @@ Analyzed information: people, books, flowerpots, accessories
 
 <img width="577" alt="step5" src="https://user-images.githubusercontent.com/97940568/172041749-325fb8cd-3f6f-4d96-b3ad-821ce8fc25b6.png">
 
-Sample video (2)
+
+
+> Sample video (2)
 
 video source : https://www.pexels.com/ko-kr/video/7709470/
 
@@ -121,9 +125,10 @@ Also in this sample video there are no audio data, we can analyze only the image
 
 ## 4. Role & Schedule
 
+* Role
 <img width="1432" alt="role" src="https://user-images.githubusercontent.com/97940568/172042266-8e687efc-0ed7-4429-b762-b243cd064da1.png">
 
-
+* Schedule
 <img width="1394" alt="schedule" src="https://user-images.githubusercontent.com/97940568/172042293-838a3616-1411-4c4c-80cc-5cb07d56a9ed.png">
 
 
