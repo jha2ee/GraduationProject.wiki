@@ -46,5 +46,7 @@
 ## 4. Future plan
 ### 1) Object detection in frame
 
-###
+### 2) Exception handling in various actions
+
+### 3) Provide easier video input
 
