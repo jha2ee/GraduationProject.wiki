@@ -7,7 +7,7 @@ The thread was created using Qthread. File and data transfers were sent to pyqtS
 # TTS list and voice playback
 The generated TTS files were read, displayed in Tablewiget, and double-clicked to play TTS when double-clicked. TTS playback was made using QmediaPlayer and QmediaPlaylist.
 # Vad algorithm
-### Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
+*  Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
 1. Convert .mp4 file to .wav format
 2. Set sample rate = 16000 for using in webrtcvad reading librosa library
 3. Define frame class to save byte, timestamp, duration per frame
