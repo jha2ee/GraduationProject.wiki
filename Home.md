@@ -22,8 +22,15 @@
 
 
 ### 4) Vad algorithm
-*Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
-*![image](https://user-images.githubusercontent.com/103511161/207016642-bb7a90ca-ab87-4c73-b2f4-a36be9d96111.png)
+* Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
+
+1. Convert .mp4 file to .wav format
+2. Set sample rate = 16000 for using in webrtcvad reading librosa library
+3. Define frame class to save byte, timestamp, duration per frame
+4. Determine voice/non-voice per frame
+5. Find continuous non-voice frames
+6. Return intervals of more than 0.5
+
 
 
 ### 5) TTS setting
