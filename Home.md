@@ -22,8 +22,8 @@
 
 
 ### 4) Vad algorithm
-## Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
-# ![image](https://user-images.githubusercontent.com/103511161/207016642-bb7a90ca-ab87-4c73-b2f4-a36be9d96111.png)
+*Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
+*![image](https://user-images.githubusercontent.com/103511161/207016642-bb7a90ca-ab87-4c73-b2f4-a36be9d96111.png)
 
 
 ### 5) TTS setting
