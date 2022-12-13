@@ -35,6 +35,26 @@
 
 ### 5) TTS setting
 
+TTS is literally a technology that turns text into speech.
+Text-to-Speech (TTS) in Python is provided in various ways.
+
+Google TTS service was used to provide natural synthetic voice while the Internet was connected.
+
+1.Receive the script as an Excel file.
+2.Separate Excel files by line.
+3.Create a TTS file per line.
+
+TTS speed setting
+
+Set the TTS voice to speed at user convenience.
+Install the ffmpeg module to set the TTS speed.
+ffmpeg is a codec used to play video and is a media format conversion tool.
+
+
+
+
+
+
 
 
 ### 6) Edit audio
