@@ -56,11 +56,51 @@
 
 
 
-
-
-
-
 ### 6) Edit audio
+* Using Library - [MoviePy](https://zulko.github.io/moviepy/#)
+
+It is Python module for video editing.
+It provides several usable functions for cutting, concatenating, compositing audios and videos.
+
+We use this library to **find TTS audio file as input, and insert to specified location in video file**.
+
+* EditAudio.py Description
+
+> 
+    function name : getOriginalAudio
+    do : get audio part from the input video
+    param : VideoFileClip object
+
+
+>
+    function name : getTTS
+    do : make a list to save TTS file names, list length is count of TTS files
+    param :
+        items - audio file name list
+
+
+>
+    function name : getTimestamp
+    do : return timestamp list to insert TTS file
+    param : 
+
+
+>
+    function name : setAudio
+    do : edit audio file with TTS list
+    param :
+        audio - original audio file
+        tts - tts file list (getTTS())
+        timestamp - time list to insert TTS (getTimestamp())
+
+
+>
+    function name : setVideo
+    do : make final video with edited audio
+    param :
+        name - video name for making
+        audio - edited audio file (setAudio())
+        video - original video to composite
 
 
 
