@@ -45,7 +45,7 @@
   2. Separate Excel files by line.
   3. Create a TTS file per line.
 
- TTS speed setting
+ TTS speed setting: 
 
   Set the TTS voice to speed at user convenience.
 
