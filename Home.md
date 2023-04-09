@@ -25,20 +25,15 @@
  to adjust the volume with the slider. The set position allows you to move forward and backward for 10 seconds, and also makes it possible to stop and 
  play.
 
-### 2) Thread
-![캡처](https://user-images.githubusercontent.com/81143217/230759958-2837d704-2a28-426f-8dae-ab90217df6aa.PNG)
+### 2) Thread, File/Data transfer
+
+![캡처](https://user-images.githubusercontent.com/81143217/230760026-49687bdf-f7e9-476c-a780-62e21257f889.PNG)
 
 
-I wrote a thread using Qthread. 
+I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
 
 
-### 3) File/Data transfer
-
-![캡처1](https://user-images.githubusercontent.com/81143217/230759965-770b5788-22f5-48fe-9e19-8fe6c89d2a39.PNG)
-
-File and data transfers were sent to pyqtSignal.
-
-### 4) Vad algorithm
+### 3) Vad algorithm
 * Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
 
 1. Convert .mp4 file to .wav format
@@ -50,7 +45,7 @@ File and data transfers were sent to pyqtSignal.
 
 
 
-### 5) TTS setting
+### 4) TTS setting
 
  TTS is literally a technology that turns text into speech.
 
@@ -73,7 +68,7 @@ File and data transfers were sent to pyqtSignal.
 
 
 
-### 6) Edit audio
+### 5) Edit audio
 * Using Library - [MoviePy](https://zulko.github.io/moviepy/#)
 
 It is Python module for video editing.
