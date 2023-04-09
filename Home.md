@@ -10,11 +10,15 @@
 ***
 ## 2. Development Description
 ### 1) GUI
+![캡처](https://user-images.githubusercontent.com/81143217/230759758-9911d81a-3de0-413a-9533-01a59bac16f0.PNG)
+
 *Base Form
+
  used Pyqt5 and QT design. I made a video player frame with QVdieowidget and made a script list, TTS list, timeline, and TTS insertion frame with 
  Qtablewiget. The progress bar is used to display the production status. In addition, the speed of the TTS image can be input to the spinbox.
 
 *Video Player
+
  It was made using Qmediaplayer and Qmediaplaylist. The slider and setPosition allow you to adjust the video playback position. We also made it possible 
  to adjust the volume with the slider. The set position allows you to move forward and backward for 10 seconds, and also makes it possible to stop and 
  play.
