@@ -26,14 +26,17 @@
  play.
 
 ### 2) Thread
-![캡처](https://user-images.githubusercontent.com/81143217/230759891-63655eb0-d64c-4cfe-8fee-2a7ab72b1f53.PNG)
+![캡처](https://user-images.githubusercontent.com/81143217/230759958-2837d704-2a28-426f-8dae-ab90217df6aa.PNG)
 
-I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
+
+I wrote a thread using Qthread. 
 
 
 ### 3) File/Data transfer
 
+![캡처1](https://user-images.githubusercontent.com/81143217/230759965-770b5788-22f5-48fe-9e19-8fe6c89d2a39.PNG)
 
+File and data transfers were sent to pyqtSignal.
 
 ### 4) Vad algorithm
 * Using webrtcVad, a VAD developed by Google, it distinguishes voice/non-voice sections.
