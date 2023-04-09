@@ -10,14 +10,14 @@
 ***
 ## 2. Development Description
 ### 1) GUI
-![캡처](https://user-images.githubusercontent.com/81143217/230759758-9911d81a-3de0-413a-9533-01a59bac16f0.PNG)
+
 
 *Base Form
 
  used Pyqt5 and QT design. I made a video player frame with QVdieowidget and made a script list, TTS list, timeline, and TTS insertion frame with 
  Qtablewiget. The progress bar is used to display the production status. In addition, the speed of the TTS image can be input to the spinbox.
-![캡처](https://user-images.githubusercontent.com/81143217/230759804-d88e09c6-7791-44bb-bd2c-5faabc4abd2b.PNG)
 
+![캡처](https://user-images.githubusercontent.com/81143217/230759758-9911d81a-3de0-413a-9533-01a59bac16f0.PNG)
 *Video Player
 
  It was made using Qmediaplayer and Qmediaplaylist. The slider and setPosition allow you to adjust the video playback position. We also made it possible 
@@ -25,6 +25,8 @@
  play.
 
 ### 2) Thread
+![캡처](https://user-images.githubusercontent.com/81143217/230759804-d88e09c6-7791-44bb-bd2c-5faabc4abd2b.PNG)
+
 I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
 
 
