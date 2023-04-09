@@ -10,7 +10,7 @@
 ***
 ## 2. Development Description
 ### 1) GUI
-
+![캡처](https://user-images.githubusercontent.com/81143217/230759857-06226720-14c1-4cd2-9835-c31113645a26.PNG)
 
 *Base Form
 
@@ -18,6 +18,7 @@
  Qtablewiget. The progress bar is used to display the production status. In addition, the speed of the TTS image can be input to the spinbox.
 
 ![캡처](https://user-images.githubusercontent.com/81143217/230759758-9911d81a-3de0-413a-9533-01a59bac16f0.PNG)
+
 *Video Player
 
  It was made using Qmediaplayer and Qmediaplaylist. The slider and setPosition allow you to adjust the video playback position. We also made it possible 
