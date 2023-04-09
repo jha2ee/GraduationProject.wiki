@@ -16,6 +16,7 @@
 
  used Pyqt5 and QT design. I made a video player frame with QVdieowidget and made a script list, TTS list, timeline, and TTS insertion frame with 
  Qtablewiget. The progress bar is used to display the production status. In addition, the speed of the TTS image can be input to the spinbox.
+![캡처](https://user-images.githubusercontent.com/81143217/230759804-d88e09c6-7791-44bb-bd2c-5faabc4abd2b.PNG)
 
 *Video Player
 
