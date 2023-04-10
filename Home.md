@@ -200,7 +200,8 @@ We use this library to **find TTS audio file as input, and insert to specified l
     param :
         items - audio file name list
 
-`    def getTTS(self, items):
+```python
+   def getTTS(self, items):
         TTS_audio = []
         for item in items:
             # TTS_audio.append(AudioFileClip("../TTS/kor_FAST" + str(i+1) + ".wav"))
@@ -234,7 +235,8 @@ Audio synthesis
 Synthesize new created audio files to existing video voice
 
 ### In main function, import this module as Audio
-`   def makeMovie(self):
+```python
+   def makeMovie(self):
         QMessageBox.warning(self, '경고', '영상 제작을 시작합니다. \n응답없음이 떠도 종료하지 마세요.\n확인을 누르면 진행됩니다.')
 
         # make input parameter (tts time list)
@@ -258,7 +260,7 @@ Synthesize new created audio files to existing video voice
         QMessageBox.information(self, '영상 제작 완료', '제작이 완료되었습니다.')
 `
 and In this part,
-after passing values to the `Audio` object based on the information input by the user, the returned video is stored in directory.
+after passing values to the ```Audio``` object based on the information input by the user, the returned video is stored in directory.
 
 
 ***
