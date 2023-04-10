@@ -200,12 +200,19 @@ We use this library to **find TTS audio file as input, and insert to specified l
     param :
         items - audio file name list
 
+`    def getTTS(self, items):
+        TTS_audio = []
+        for item in items:
+            # TTS_audio.append(AudioFileClip("../TTS/kor_FAST" + str(i+1) + ".wav"))
+            TTS_audio.append(AudioFileClip(item))
+        return TTS_audio`
 
+Receive TTS files based on video and script excel files and save them to **one list** for audio editing.
 >
     function name : getTimestamp
     do : return timestamp list to insert TTS file
     param : 
-
+Save the location to insert TTS to insert TTS.
 
 >
     function name : setAudio
@@ -214,7 +221,7 @@ We use this library to **find TTS audio file as input, and insert to specified l
         audio - original audio file
         tts - tts file list (getTTS())
         timestamp - time list to insert TTS (getTimestamp())
-
+Audio synthesis
 
 >
     function name : setVideo
@@ -224,6 +231,34 @@ We use this library to **find TTS audio file as input, and insert to specified l
         audio - edited audio file (setAudio())
         video - original video to composite
 
+Synthesize new created audio files to existing video voice
+
+### In main function, import this module as Audio
+`   def makeMovie(self):
+        QMessageBox.warning(self, '경고', '영상 제작을 시작합니다. \n응답없음이 떠도 종료하지 마세요.\n확인을 누르면 진행됩니다.')
+
+        # make input parameter (tts time list)
+        input_list = []
+        tts_file_list = []  # file list
+
+        for n, value in enumerate(self.timeline_list):  # loop over items in first column
+            if self.insert_TTS.item(n, 0) is None:
+                self.insert_TTS.setItem(n, 0, QTableWidgetItem(''))
+            item = self.insert_TTS.item(n, 0).text()
+            if item != '':
+                input_list.append(value)
+                tts_file_list.append(item)
+
+        obj = Audio(self.file[0], input_list)
+        obj.setVideo(obj.videoName,
+                     obj.setAudio(obj.getOriginalAudio(obj.video),
+                                  obj.getTTS(tts_file_list)),
+                     obj.video)
+
+        QMessageBox.information(self, '영상 제작 완료', '제작이 완료되었습니다.')
+`
+and In this part,
+after passing values to the `Audio` object based on the information input by the user, the returned video is stored in directory.
 
 
 ***
