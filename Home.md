@@ -235,7 +235,7 @@ Audio synthesis
 
 Synthesize new created audio files to existing video voice
 
-### In main function, import this module as Audio
+**In main function, import this module as Audio**
 ```python
    from EditAudio import EditAudio as Audio
 ```
