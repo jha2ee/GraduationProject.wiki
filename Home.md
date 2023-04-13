@@ -175,7 +175,57 @@ I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
 
   ffmpeg is a codec used to play video and is a media format conversion tool.
 
+    def ToTTS(self, file):  # tts 변환 부분
+        load_wb = load_workbook(file, data_only=True)
+        # 시트 이름으로 불러오기
+        load_ws = load_wb['Sheet1']
+        maxrow = load_ws.max_row
+        self.progressBar.setMaximum(maxrow - 1)
+        self.thread.countChanged.connect(self.onCountChanged)
+        self.thread.start()
+        self.speed_sender.emit(self.speed_control.value())
+        self.file_sender.emit(file)
+        # TTS fileList
+        path_dir = "../TTS/*"
+        fList = glob.glob(path_dir)
+        fList = [file for file in fList if file.endswith('.wav')]
+        fList = natsort.natsorted(fList)
+        row = len(fList)
+        self.tts_list.setRowCount(row)
+        self.tts_list.setColumnCount(1)
+        for i in range(0, row):
+            self.tts_list.setItem(i, 0, QTableWidgetItem(fList[i]))
+        self.createPlaylist()
 
+
+    def ToTTS2(self, file):
+        self._mutex.lock()
+        count = 0
+        self.countChanged.emit(count)
+        if file is None:
+            self.btn_script_add.setEnabled(False)
+        else:
+            load_wb = load_workbook(file, data_only=True)
+            # 시트 이름으로 불러오기
+            load_ws = load_wb['Sheet1']
+            maxrow = load_ws.max_row
+
+            # 셀 주소로 값 출력
+            for i in range(2, maxrow + 1):
+                count += 1
+                a = load_ws['A' + str(i)].value
+                eng_wav = gTTS(a, lang='ko')
+                eng_wav.save('../TTS/kor' + str(i - 1) + '.wav')
+                audio.a_speed('../TTS/kor' + str(i - 1) + '.wav', self.speedValue,
+                              '../TTS/kor_FAST' + str(i - 1) + '.wav')
+                if os.path.exists('../TTS/kor' + str(i - 1) + '.wav'):
+                    os.remove('../TTS/kor' + str(i - 1) + '.wav')
+                else:
+                    print("파일 존재 안함")
+                self.countChanged.emit(count)
+        self._mutex.unlock()
+        self.quit()
+        self.wait(5000)
 
 
 ### 5) Edit audio
