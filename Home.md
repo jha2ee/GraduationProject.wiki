@@ -175,7 +175,7 @@ I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
 
   ffmpeg is a codec used to play video and is a media format conversion tool.
 
-####Import tts file and transfer to playlist
+#### Import tts file and transfer to playlist
 
 
     def ToTTS(self, file):  # tts 변환 부분
@@ -201,7 +201,7 @@ I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
         self.createPlaylist()
 
 
-####Allows you to specify the playback speed of the imported tts
+#### Allows you to specify the playback speed of the imported tts
 
     def ToTTS2(self, file):
         self._mutex.lock()
