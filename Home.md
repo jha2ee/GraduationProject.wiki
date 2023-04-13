@@ -175,6 +175,9 @@ I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
 
   ffmpeg is a codec used to play video and is a media format conversion tool.
 
+Import tts file and transfer to playlist
+
+
     def ToTTS(self, file):  # tts 변환 부분
         load_wb = load_workbook(file, data_only=True)
         # 시트 이름으로 불러오기
@@ -197,6 +200,8 @@ I wrote a thread using Qthread. File and data transfers were sent to pyqtSignal.
             self.tts_list.setItem(i, 0, QTableWidgetItem(fList[i]))
         self.createPlaylist()
 
+
+Allows you to specify the playback speed of the imported tts
 
     def ToTTS2(self, file):
         self._mutex.lock()
